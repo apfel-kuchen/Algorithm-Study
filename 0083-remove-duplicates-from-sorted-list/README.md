@@ -23,3 +23,11 @@
 	<li><code>-100 &lt;= Node.val &lt;= 100</code></li>
 	<li>The list is guaranteed to be <strong>sorted</strong> in ascending order.</li>
 </ul>
+
+
+---
+
+### Idea
+
+- 노드가 `0`개 또는 `1`개일 경우에 대한 예외처리   
+- `while` 문을 돌면 `follow` 의 값이 변화하므로 그때그때 같은 조건으로 검사를 다시 해야 함.   
