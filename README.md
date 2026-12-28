@@ -250,6 +250,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | ------- |
 | [0002-add-two-numbers](https://github.com/sieunBae00/Algorithm-Study/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/sieunBae00/Algorithm-Study/tree/master/0021-merge-two-sorted-lists) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/sieunBae00/Algorithm-Study/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0206-reverse-linked-list](https://github.com/sieunBae00/Algorithm-Study/tree/master/0206-reverse-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/sieunBae00/Algorithm-Study/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Design
