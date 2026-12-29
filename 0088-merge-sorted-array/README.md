@@ -46,3 +46,13 @@ Note that because m = 0, there are no elements in nums1. The 0 is only there to 
 
 <p>&nbsp;</p>
 <p><strong>Follow up: </strong>Can you come up with an algorithm that runs in <code>O(m + n)</code> time?</p>
+
+
+---
+
+### Idea
+
+"뒤에서부터 채우는 투포인터"    
+    
+처음 생각) 앞에서부터 채운다면... `nums1` 배열을 복사해 둬야 하나?    
+-> 뒤에서부터 채우면 된다. !!    
