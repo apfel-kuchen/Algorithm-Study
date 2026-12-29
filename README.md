@@ -10,6 +10,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sieunBae00/Algorithm-Study/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0066-plus-one](https://github.com/sieunBae00/Algorithm-Study/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/sieunBae00/Algorithm-Study/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/sieunBae00/Algorithm-Study/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sieunBae00/Algorithm-Study/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/sieunBae00/Algorithm-Study/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sieunBae00/Algorithm-Study/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -49,6 +50,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | [0015-3sum](https://github.com/sieunBae00/Algorithm-Study/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sieunBae00/Algorithm-Study/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/sieunBae00/Algorithm-Study/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/sieunBae00/Algorithm-Study/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/sieunBae00/Algorithm-Study/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/sieunBae00/Algorithm-Study/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/sieunBae00/Algorithm-Study/tree/master/0345-reverse-vowels-of-a-string) |
@@ -122,6 +124,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | ------- |
 | [0015-3sum](https://github.com/sieunBae00/Algorithm-Study/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/sieunBae00/Algorithm-Study/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/sieunBae00/Algorithm-Study/tree/master/0088-merge-sorted-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sieunBae00/Algorithm-Study/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/sieunBae00/Algorithm-Study/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/sieunBae00/Algorithm-Study/tree/master/0268-missing-number) |
