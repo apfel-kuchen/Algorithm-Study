@@ -103,6 +103,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/sieunBae00/Algorithm-Study/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sieunBae00/Algorithm-Study/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/sieunBae00/Algorithm-Study/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/sieunBae00/Algorithm-Study/tree/master/0268-missing-number) |
@@ -161,6 +162,7 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 | ------- |
 | [0002-add-two-numbers](https://github.com/sieunBae00/Algorithm-Study/tree/master/0002-add-two-numbers) |
 | [0066-plus-one](https://github.com/sieunBae00/Algorithm-Study/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/sieunBae00/Algorithm-Study/tree/master/0069-sqrtx) |
 | [0241-different-ways-to-add-parentheses](https://github.com/sieunBae00/Algorithm-Study/tree/master/0241-different-ways-to-add-parentheses) |
 | [0268-missing-number](https://github.com/sieunBae00/Algorithm-Study/tree/master/0268-missing-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/sieunBae00/Algorithm-Study/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -338,4 +340,8 @@ This is an auto push repository for Baekjoon Online Judge created with [Baekjoon
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/sieunBae00/Algorithm-Study/tree/master/0547-number-of-provinces) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/sieunBae00/Algorithm-Study/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
