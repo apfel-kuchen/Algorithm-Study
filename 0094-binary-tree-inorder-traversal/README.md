@@ -51,3 +51,9 @@
 
 <p>&nbsp;</p>
 <strong>Follow up:</strong> Recursive solution is trivial, could you do it iteratively?
+
+---
+
+### Idea
+
+정답 배열 `ans` 을 클래스의 멤버 변수로 두어 방문하는 노드들을 저장하도록 한다.  
