@@ -29,3 +29,12 @@
 	<li>The number of nodes in the tree is in the range <code>[0, 5000]</code>.</li>
 	<li><code>-10<sup>4</sup> &lt;= Node.val &lt;= 10<sup>4</sup></code></li>
 </ul>
+
+
+---
+
+### Idea
+
+균형 트리는 트리의 '__모든__ 서브트리에 대하여' 높이차 `1` 이하가 성립해야 함에 유의한다.    
+    
+따라서 `root` 의 왼/오 서브트리만을 비교하여서는 안 되고, 해당 서브트리 내의 서브트리들에 대해서도 재귀적으로 고려해야 한다.    
